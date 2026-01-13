@@ -7,16 +7,16 @@ class Node {
 
 class LinkedList {
   constructor() {
-    this.head = null;
+    this.headN = null;
   }
 
   append(value) {
   const newNode = new Node(value);
-if (this.head === null){
-  this.head = newNode;
+if (this.headN === null){
+  this.headN = newNode;
   return;
 }
-let current = this.head;
+let current = this.headN;
 while(current.nextNode !== null){
   current = current.nextNode;
 }
@@ -25,17 +25,21 @@ current.nextNode = newNode;
 
   prepend(value){
     const node = new Node(value);
-    node.nextNode = this.head;
-this.head = node;
+    node.nextNode = this.headN;
+this.headN = node;
   }
 
   size(){
     let count = 0;
-    let current = this.head;
+    let current = this.headN;
     while(current !== null){
       count++;
       current = current.nextNode
     }
     return count;
+  }
+
+  head(){
+    return this.headN;
   }
 }
