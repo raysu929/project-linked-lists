@@ -42,4 +42,15 @@ this.headN = node;
   head(){
     return this.headN;
   }
+
+  tail(){
+    if(this.headN === null) return null;
+
+    let current = this.headN;
+    while(current.nextNode !== null){
+      current = current.nextNode;
+    }
+    return current;
+  }
+
 }
