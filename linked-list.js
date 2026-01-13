@@ -72,4 +72,15 @@ this.headN = node;
       this.headN = this.headN.nextNode;
       return popped;
   }
+
+  contains(value){
+    let current = this.headN;
+    while(current !== null){
+      if (current.value === value){
+        return true;
+      }
+      current = current.nextNode;
+    }
+return false
+  }
 }
