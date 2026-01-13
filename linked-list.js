@@ -97,4 +97,15 @@ return false
   }
   return -1;
 }
+
+toString(){
+  let nodeString = "";
+  let current = this.headN;
+  while (current !== null){
+    nodeString += `(${current.value}) -> `;
+    current = current.nextNode;
+  }
+  nodeString += "null";
+  return nodeString;
+}
 }
