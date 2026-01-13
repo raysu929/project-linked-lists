@@ -65,4 +65,11 @@ this.headN = node;
     }
     return null;
   }
+
+  pop(){
+    if (this.headN === null) return undefined;
+      const popped = this.headN.value;
+      this.headN = this.headN.nextNode;
+      return popped;
+  }
 }
