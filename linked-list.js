@@ -22,4 +22,10 @@ while(current.nextNode !== null){
 }
 current.nextNode = newNode;
   }
+
+  prepend(value){
+    const node = new Node(value);
+    node.nextNode = this.head;
+this.head = node;
+  }
 }
