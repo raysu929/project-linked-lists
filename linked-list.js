@@ -109,3 +109,5 @@ toString(){
   return nodeString;
 }
 }
+
+export default LinkedList;
