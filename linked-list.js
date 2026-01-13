@@ -53,4 +53,16 @@ this.headN = node;
     return current;
   }
 
+  at(index){
+    if (index < 0) return null;
+    let current = this.headN;
+    let count = 0;
+
+    while (current !== null){
+      if (count === index) return current;
+      current = current.nextNode;
+      count++
+    }
+    return null;
+  }
 }
