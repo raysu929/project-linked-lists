@@ -83,4 +83,18 @@ this.headN = node;
     }
 return false
   }
+
+  findIndex(value){
+    let current = this.headN;
+    let index = 0;
+
+    while(current !== null){
+    if (current.value === value){
+      return index;
+    }
+    current = current.nextNode;
+    index++;
+  }
+  return -1;
+}
 }
